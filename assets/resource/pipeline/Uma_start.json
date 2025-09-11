@@ -124,11 +124,12 @@
         "recognition": "TemplateMatch",
         "template": "助手2.jpg",
         "roi": [
-            574,
-            430,
-            128,
-            117
+            569,
+            370,
+            131,
+            399
         ],
+        "threshold": 0.5,
         "action": "Click",
         "next": [
             "开始脚本3"
