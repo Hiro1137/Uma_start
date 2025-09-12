@@ -103,6 +103,7 @@
         ]
     },
     "开始脚本1": {
+        "pre_wait_freezes": 5000,
         "action": "Swipe",
         "begin": [
             338,
