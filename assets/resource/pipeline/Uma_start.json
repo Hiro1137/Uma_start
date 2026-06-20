@@ -13,35 +13,18 @@
         "expected": [
             "加速"
         ],
-        "roi": [
-            502,
-            239,
-            166,
-            101
-        ],
-        "pre_delay": 5000,
+        "roi": [495, 176, 200, 962],
+        "pre_wait_freezes": {
+            "time": 1000,
+            "threshold": 0.95,
+            "timeout": 10000
+        },
+        "pre_delay": 200,
         "action": "Click",
+        "timeout": 15000,
         "next": [
-            "启动加速2",
-            "检测加速已启动"
-        ]
-    },
-    "启动加速2": {
-        "recognition": "OCR",
-        "expected": [
-            "日服"
-        ],
-        "roi": [
-            500,
-            177,
-            186,
-            456
-        ],
-        "pre_delay": 5000,
-        "action": "Click",
-        "next": [
-            "启动加速",
-            "检测加速已启动"
+            "检测加速已启动",
+            "启动加速"
         ]
     },
     "检测加速已启动": {
@@ -49,18 +32,13 @@
         "expected": [
             "加速技术"
         ],
-        "roi": [
-            26,
-            142,
-            669,
-            417
-        ],
+        "roi": [26, 142, 669, 417],
         "next": [
             "返回桌面"
         ]
     },
     "返回桌面": {
-        "action": "Key",
+        "action": "ClickKey",
         "key": 3,
         "next": [
             "检测桌面"
@@ -71,12 +49,7 @@
         "expected": [
             "UU加速器"
         ],
-        "roi": [
-            351,
-            347,
-            191,
-            212
-        ],
+        "roi": [351, 347, 191, 212],
         "next": [
             "启动赛马娘助手"
         ]
@@ -91,32 +64,17 @@
     "检测助手按钮": {
         "recognition": "TemplateMatch",
         "template": "助手.jpg",
-        "roi": [
-            597,
-            40,
-            122,
-            1090
-        ],
+        "roi": [597, 40, 122, 1090],
         "timeout": 20000,
         "next": [
             "开始脚本1"
         ]
     },
     "开始脚本1": {
-        "pre_wait_freezes": 5000,
         "action": "Swipe",
-        "begin": [
-            338,
-            10,
-            1,
-            1
-        ],
-        "end": [
-            342,
-            512,
-            1,
-            1
-        ],
+        "begin": [338, 10],
+        "end": [342, 512],
+        "duration": 500,
         "next": [
             "开始脚本2"
         ]
@@ -124,13 +82,7 @@
     "开始脚本2": {
         "recognition": "TemplateMatch",
         "template": "助手2.jpg",
-        "roi": [
-            569,
-            370,
-            131,
-            399
-        ],
-        "threshold": 0.5,
+        "roi": [574, 430, 128, 117],
         "action": "Click",
         "next": [
             "开始脚本3"
@@ -141,19 +93,14 @@
         "expected": [
             "开始运行"
         ],
-        "roi": [
-            14,
-            974,
-            705,
-            305
-        ],
+        "roi": [14, 974, 705, 305],
         "action": "Click",
         "next": [
             "返回桌面2"
         ]
     },
     "返回桌面2": {
-        "action": "Key",
+        "action": "ClickKey",
         "key": 3,
         "timeout": 20000,
         "next": [
@@ -166,12 +113,7 @@
         "expected": [
             "继续"
         ],
-        "roi": [
-            381,
-            1167,
-            277,
-            89
-        ],
+        "roi": [381, 1167, 277, 89],
         "timeout": 50000,
         "action": "Click"
     }
