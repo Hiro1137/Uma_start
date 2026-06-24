@@ -13,7 +13,12 @@
         "expected": [
             "加速"
         ],
-        "roi": [495, 176, 200, 962],
+        "roi": [
+            495,
+            176,
+            200,
+            962
+        ],
         "pre_wait_freezes": {
             "time": 1000,
             "threshold": 0.95,
@@ -32,7 +37,12 @@
         "expected": [
             "加速技术"
         ],
-        "roi": [26, 142, 669, 417],
+        "roi": [
+            26,
+            142,
+            669,
+            417
+        ],
         "next": [
             "返回桌面"
         ]
@@ -49,7 +59,12 @@
         "expected": [
             "UU加速器"
         ],
-        "roi": [351, 347, 191, 212],
+        "roi": [
+            351,
+            347,
+            191,
+            212
+        ],
         "next": [
             "启动赛马娘助手"
         ]
@@ -64,17 +79,21 @@
     "检测助手按钮": {
         "recognition": "TemplateMatch",
         "template": "助手.jpg",
-        "roi": [597, 40, 122, 1090],
+        "roi": [
+            597,
+            40,
+            122,
+            1090
+        ],
         "timeout": 20000,
         "next": [
-            "开始脚本1"
+            "原生命令展开通知栏"
         ]
     },
-    "开始脚本1": {
-        "action": "Swipe",
-        "begin": [338, 10],
-        "end": [342, 512],
-        "duration": 500,
+    "原生命令展开通知栏": {
+        "action": "Shell",
+        "cmd": "cmd statusbar expand-notifications",
+        "pre_delay": 500,
         "next": [
             "开始脚本2"
         ]
@@ -82,8 +101,15 @@
     "开始脚本2": {
         "recognition": "TemplateMatch",
         "template": "助手2.jpg",
-        "roi": [574, 430, 128, 117],
+        "roi": [
+            574,
+            430,
+            128,
+            117
+        ],
+        "pre_delay": 500,
         "action": "Click",
+        "timeout": 10000,
         "next": [
             "开始脚本3"
         ]
@@ -93,7 +119,12 @@
         "expected": [
             "开始运行"
         ],
-        "roi": [14, 974, 705, 305],
+        "roi": [
+            14,
+            974,
+            705,
+            305
+        ],
         "action": "Click",
         "next": [
             "返回桌面2"
@@ -113,7 +144,12 @@
         "expected": [
             "继续"
         ],
-        "roi": [381, 1167, 277, 89],
+        "roi": [
+            381,
+            1167,
+            277,
+            89
+        ],
         "timeout": 50000,
         "action": "Click"
     }

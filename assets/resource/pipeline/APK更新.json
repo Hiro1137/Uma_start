@@ -62,9 +62,6 @@
         "timeout": 300000,
         "next": [
             "更新应用"
-        ],
-        "on_error": [
-            "无应用更新"
         ]
     },
     "安装应用2_alt": {
@@ -112,14 +109,14 @@
             159,
             54
         ],
-        "action": "Key",
+        "action": "ClickKey",
         "key": 3,
         "next": [
             "打开uu"
         ]
     },
     "无应用更新": {
-        "action": "Key",
+        "action": "ClickKey",
         "key": 3,
         "next": [
             "打开uu"
