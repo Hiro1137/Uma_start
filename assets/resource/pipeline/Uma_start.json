@@ -109,6 +109,12 @@
         ],
         "pre_delay": 500,
         "action": "Click",
+        "target_offset": [
+            -100,
+            0,
+            0,
+            0
+        ],
         "timeout": 10000,
         "next": [
             "开始脚本3"
