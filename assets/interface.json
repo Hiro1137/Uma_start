@@ -17,7 +17,7 @@
     "task": [
         {
             "name": "开始游戏",
-            "entry": "打开apkupdater"
+            "entry": "打开uu"
         }
     ]
 }
