@@ -39,9 +39,9 @@
         ],
         "roi": [
             30,
-            560,
             320,
-            180
+            350,
+            320
         ],
         "next": [
             "返回桌面"
@@ -60,10 +60,10 @@
             "UU加速器"
         ],
         "roi": [
-            351,
-            347,
-            191,
-            212
+            0,
+            0,
+            720,
+            1280
         ],
         "next": [
             "启动赛马娘助手"
@@ -78,43 +78,32 @@
     },
     "检测助手按钮": {
         "recognition": "TemplateMatch",
-        "template": "助手.jpg",
+        "template": "助手_mumu12.jpg",
         "roi": [
             597,
             40,
             122,
             1090
         ],
+        "action": "Click",
         "timeout": 20000,
         "next": [
-            "原生命令展开通知栏"
+            "点击启动脚本"
         ]
     },
-    "原生命令展开通知栏": {
-        "action": "Shell",
-        "cmd": "cmd statusbar expand-notifications",
-        "pre_delay": 500,
-        "next": [
-            "开始脚本2"
-        ]
-    },
-    "开始脚本2": {
-        "recognition": "TemplateMatch",
-        "template": "助手2.jpg",
+    "点击启动脚本": {
+        "recognition": "OCR",
+        "expected": [
+            "^启动$"
+        ],
         "roi": [
-            574,
-            430,
-            128,
-            117
+            260,
+            40,
+            400,
+            1000
         ],
         "pre_delay": 500,
         "action": "Click",
-        "target_offset": [
-            -100,
-            0,
-            0,
-            0
-        ],
         "timeout": 10000,
         "next": [
             "开始脚本3"
@@ -123,7 +112,8 @@
     "开始脚本3": {
         "recognition": "OCR",
         "expected": [
-            "开始运行"
+            "开始运行",
+            "继续"
         ],
         "roi": [
             14,
